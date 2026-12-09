@@ -1,0 +1,72 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@theme {
+  --color-warroom-canvas: #0B1120;
+  --color-warroom-panel: #111827;
+  --color-warroom-elevated: #161F33;
+  --color-warroom-border: #1F2937;
+  --color-warroom-sev1: #EF4444;
+  --color-warroom-sev2: #F59E0B;
+  --color-warroom-healthy: #10B981;
+  --color-warroom-active: #06B6D4;
+
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: #0B1120;
+    color: #F1F5F9;
+    font-family: var(--font-sans);
+  }
+
+  * {
+    border-color: #1F2937;
+  }
+}
+
+.font-mono-telemetry {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* React Flow dark mode overrides */
+.react-flow__controls-button {
+  background-color: #111827 !important;
+  border-color: #1F2937 !important;
+  color: #CBD5E1 !important;
+  fill: #CBD5E1 !important;
+}
+
+.react-flow__controls-button:hover {
+  background-color: #1E293B !important;
+}
+
+.react-flow__minimap {
+  background-color: #0B1120 !important;
+  border: 1px solid #1F2937 !important;
+}
+
+/* Custom slim dark scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B1120;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1F2937;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
